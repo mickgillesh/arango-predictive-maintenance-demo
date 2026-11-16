@@ -91,8 +91,7 @@ Note on query types (from the SDK's `retrievers.proto`): `GLOBAL = 1`, `LOCAL = 
   the base.
 
 ### §4 Corpus
-- 36 documents of three kinds: ADs (mandatory, from regulators), SBs (recommended, from
-  OEMs) and AMM task cards (procedures).
+- 36 documents of three kinds: **Airworthiness Directive**. A legally binding order from an aviation regulator, **Service Bulletin**. A notice from the OEM (Original Equipment Manufacturer), and **Aircraft Maintenance Manual** The approved manual of maintenance.
 - The documents name models, subsystems, sensors, part names, tools and other documents,
   which gives AutoGraph shared entities to connect.
 - Distractor documents for engines the operator doesn't fly: retrieval must not answer from them.
